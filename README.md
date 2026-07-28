@@ -17,7 +17,7 @@ A full-stack MERN application for tracking Data Structures & Algorithms problems
 
 ## Tech Stack
 
-**Frontend:** React (Vite), Tailwind CSS, Zustand, TanStack Query, Recharts, Framer Motion, React Quill
+**Frontend:** React (Vite), Tailwind CSS
 
 **Backend:** Node.js, Express, MongoDB, Mongoose, JWT, Nodemailer
 
